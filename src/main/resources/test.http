@@ -1,0 +1,16 @@
+### login
+POST http://localhost:8080/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123"
+}
+
+### Public
+GET http://localhost:8080/public/hello
+
+### Secured
+GET http://localhost:8080/api/me
+Authorization: Bearer eyJhbGciOiJIUzM4NCJ9.eyJzdWIiOiJhZG1pbiIsImlhdCI6MTc4NDYzODY3NCwiZXhwIjoxNzg0NzI1MDc0fQ.I1EY5TESft-ZLslCZyt8zPGPvTLSzNwaBRFCCjK-ZTa0dHVMxIPvc1mP-_vQn47Q
+
